@@ -23,7 +23,9 @@ const ResCalendarStrip = () => {
       onDateSelected={selectDate}
       selectedDate={moment(selectedDate)}
       minDate={moment()}
-      maxDate={moment()}
+      maxDate={moment().add(7, "days")}
+      leftSelector={[]}
+      rightSelector={[]}
     />
   );
 };
@@ -38,8 +40,7 @@ const styles = StyleSheet.create({
   calendarStrip: {
     height: 110,
     width: "100%", // <--- Force it to fill the screen width
-    paddingTop: 10,
-    paddingBottom: 10,
+    padding: 10,
   },
   headerText: {
     color: "#1A1C1E",
